@@ -7,12 +7,11 @@
 <meta name="theme-color" content="#f0edfd" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#15143a" media="(prefers-color-scheme: dark)">
 <title>Apps that fill in default values for new Jira issues · Proofbench</title>
-<meta name="description" content="A comparison in progress. Its results appear here once it is published.">
-<meta name="robots" content="noindex">
+<meta name="description" content="What each app that claims to answer JRACLOUD-4812 does and does not do, tested with the same 7 checks.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Proofbench">
 <meta property="og:title" content="Apps that fill in default values for new Jira issues">
-<meta property="og:description" content="A comparison in progress. Its results appear here once it is published.">
+<meta property="og:description" content="What each app that claims to answer JRACLOUD-4812 does and does not do, tested with the same 7 checks.">
 <meta property="og:url" content="https://world-wide-nodes.github.io/App_Testing_Lab/c/default-values/">
 <meta property="og:image" content="https://world-wide-nodes.github.io/App_Testing_Lab/assets/share-proofbench.png">
 <meta property="og:image:width" content="1200">
@@ -22,7 +21,9 @@
 <meta name="twitter:image" content="https://world-wide-nodes.github.io/App_Testing_Lab/assets/share-proofbench.png">
 <meta name="twitter:image:alt" content="Proofbench: which Confluence or Jira app really does what you asked for? The same checks for every app, and results are never for sale.">
 <meta name="twitter:title" content="Apps that fill in default values for new Jira issues">
-<meta name="twitter:description" content="A comparison in progress. Its results appear here once it is published.">
+<meta name="twitter:description" content="What each app that claims to answer JRACLOUD-4812 does and does not do, tested with the same 7 checks.">
+<link rel="canonical" href="https://world-wide-nodes.github.io/App_Testing_Lab/c/default-values/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Apps that fill in default values for new Jira issues","description":"What each app that claims to answer JRACLOUD-4812 does and does not do, tested with the same 7 checks.","url":"https://world-wide-nodes.github.io/App_Testing_Lab/c/default-values/","mainEntityOfPage":"https://world-wide-nodes.github.io/App_Testing_Lab/c/default-values/","author":{"@type":"Organization","@id":"https://world-wide-nodes.github.io/App_Testing_Lab/#lab","name":"Proofbench","url":"https://world-wide-nodes.github.io/App_Testing_Lab/","email":"proofbench.lab@proton.me"},"publisher":{"@type":"Organization","@id":"https://world-wide-nodes.github.io/App_Testing_Lab/#lab","name":"Proofbench","url":"https://world-wide-nodes.github.io/App_Testing_Lab/","email":"proofbench.lab@proton.me"},"about":[{"@type":"SoftwareApplication","name":"Kantega Issue Templates for Jira","applicationCategory":"BusinessApplication","publisher":{"@type":"Organization","name":"Kantega SSO"},"url":"https://marketplace.atlassian.com/apps/1228920"},{"@type":"SoftwareApplication","name":"Default Field Values for Jira","applicationCategory":"BusinessApplication","publisher":{"@type":"Organization","name":"Loomwise"},"url":"https://marketplace.atlassian.com/apps/2378918054"},{"@type":"SoftwareApplication","name":"Default Values for 'Create Issue' screen - Issue Templates","applicationCategory":"BusinessApplication","publisher":{"@type":"Organization","name":"Big Fig Tree"},"url":"https://marketplace.atlassian.com/apps/1211873"},{"@type":"SoftwareApplication","name":"Defaults Everywhere for Jira","applicationCategory":"BusinessApplication","publisher":{"@type":"Organization","name":"ExtraTac Apps"},"url":"https://marketplace.atlassian.com/apps/1002341141"},{"@type":"SoftwareApplication","name":"Dynamic Forms for Jira","applicationCategory":"BusinessApplication","publisher":{"@type":"Organization","name":"Deviniti"},"url":"https://marketplace.atlassian.com/apps/1210820"},{"@type":"SoftwareApplication","name":"Field Defaults for Jira","applicationCategory":"BusinessApplication","publisher":{"@type":"Organization","name":"Ordixio"},"url":"https://marketplace.atlassian.com/apps/226326602"},{"@type":"SoftwareApplication","name":"Issue Templates Pro - Description Templates for Jira","applicationCategory":"BusinessApplication","publisher":{"@type":"Organization","name":"Narva Software"},"url":"https://marketplace.atlassian.com/apps/1228993"},{"@type":"SoftwareApplication","name":"Issue Templates, Defaults and Recurring for Jira","applicationCategory":"BusinessApplication","publisher":{"@type":"Organization","name":"Katabarwa Labs"},"url":"https://marketplace.atlassian.com/apps/1557180267"},{"@type":"SoftwareApplication","name":"Templating.app🚀Project Templates \u0026 Issue Templates for Jira","applicationCategory":"BusinessApplication","publisher":{"@type":"Organization","name":"Seibert"},"url":"https://marketplace.atlassian.com/apps/1224664"}],"datePublished":"2026-12-02T23:35:16Z","dateModified":"2026-12-02T23:35:16Z","image":"https://world-wide-nodes.github.io/App_Testing_Lab/assets/share-proofbench.png"}</script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/site.css?v=07ff1fd117">
 </head>
@@ -74,30 +75,264 @@
 <header class="page-head">
   <div class="wrap">
     <p class="crumbs"><a href="../../#comparisons"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg>All comparisons</a></p>
-    <p class="kicker">Comparison in progress</p>
+    <p class="kicker">Comparison of Jira Cloud apps</p>
     <h1>Apps that fill in default values for new Jira issues</h1>
-    <p class="lead">We are testing every Jira Cloud app that claims to answer the request <a href="https://jira.atlassian.com/browse/JRACLOUD-4812" rel="nofollow noopener">JRACLOUD-4812</a>, 2,800 votes, 1,180 watchers, with the same checks for each. The results appear on this page once the comparison is published.</p>
+    <p class="lead">They all claim to answer the request <a href="https://jira.atlassian.com/browse/JRACLOUD-4812">JRACLOUD-4812</a>: <q>Default values of system fields</q>. We installed each one on our own test site and ran the same 7 checks on it.</p>
+    <div class="answer answer-none">
+      <span class="icon-tile"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-info"/></svg></span>
+      <div>
+        <p class="answer-kicker">The short answer</p>
+        <p class="answer-line">No app passed all 7 checks.</p>
+        <p>1 of 9 apps were tested. Each result is below, A to Z by name. <a href="#results">See every check</a></p>
+      </div>
+    </div>
+    <ul class="facts">
+      <li><span>Request</span><span>JRACLOUD-4812, 2,800 votes, 1,180 watchers, open since 2004, status <em>Future Consideration</em> (read on 30 November 2026)</span></li>
+      <li><span>Apps</span><span>9 found, 1 tested</span></li>
+      <li><span>Tested on</span><span>Free</span></li>
+      <li><span>Dates</span><span>Published 3 December 2026</span></li>
+    </ul>
   </div>
 </header>
 
 <div class="wrap">
-  <section class="section section-first" aria-labelledby="stage-title">
+  <section class="section section-first" id="results" aria-labelledby="results-title">
     <div class="section-head">
-      <h2 id="stage-title">Where it stands</h2>
-      <p class="note">Each maker sees their own results first and has three working days to correct a fact or to object. <a href="../../method/">How we test</a></p>
+      <h2 id="results-title">Results</h2>
+      <p class="note">Apps are listed A to Z by name, not by result. Apps we could not test come last. A count leaves out checks that could not run.</p>
     </div>
-    <ul class="cards">
-      <li class="card card-progress">
-        <h3>Apps that fill in default values for new Jira issues</h3>
-        <p class="request">For the request <a href="https://jira.atlassian.com/browse/JRACLOUD-4812" rel="nofollow noopener">JRACLOUD-4812</a>, 2,800 votes, 1,180 watchers. 9 apps claim to answer it.</p>
-        <ol class="stages" role="list" aria-label="Stage"><li class="stage stage-now" aria-current="step">Makers told</li><li class="stage stage-next">Testing</li><li class="stage stage-next">Makers check results</li><li class="stage stage-next">Ready to publish</li><li class="stage stage-next">Published</li></ol>
-        <p class="progress-now"><strong>Now:</strong> We have told each maker what we will check. Testing comes next.</p>
-        <p class="note">App names and results appear here once the comparison is published.</p>
-      </li>
-    </ul>
+    <ol class="check-key"><li><span class="sid">D1</span> Priority is filled in</li><li><span class="sid">D2</span> Assignee is filled in</li><li><span class="sid">D3</span> Labels are filled in</li><li><span class="sid">D4</span> Components are filled in</li><li><span class="sid">D5</span> Description is filled in</li><li><span class="sid">D6</span> Defaults for one issue type stay off another</li><li><span class="sid">D7</span> A value typed on the create screen is kept</li></ol>
+    <div class="matrix">
+    <table class="results">
+      <caption class="sr-only">Each app's result in each check</caption>
+      <thead><tr><th scope="col">App</th><th scope="col"><span class="sid">D1</span> <span class="stitle">Priority is filled in</span></th><th scope="col"><span class="sid">D2</span> <span class="stitle">Assignee is filled in</span></th><th scope="col"><span class="sid">D3</span> <span class="stitle">Labels are filled in</span></th><th scope="col"><span class="sid">D4</span> <span class="stitle">Components are filled in</span></th><th scope="col"><span class="sid">D5</span> <span class="stitle">Description is filled in</span></th><th scope="col"><span class="sid">D6</span> <span class="stitle">Defaults for one issue type stay off another</span></th><th scope="col"><span class="sid">D7</span> <span class="stitle">A value typed on the create screen is kept</span></th><th scope="col" class="score">Passed</th></tr></thead>
+      <tbody>
+      <tr><th scope="row"><a href="#app-seibertmedia.descriptiontemplates">Kantega Issue Templates for Jira</a></th><td data-label="D1 Priority is filled in" data-sid="D1"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span></td><td data-label="D2 Assignee is filled in" data-sid="D2"><span class="pill pill-fail"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-fail"/></svg><span class="word">Failed</span></span></td><td data-label="D3 Labels are filled in" data-sid="D3"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span></td><td data-label="D4 Components are filled in" data-sid="D4"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span></td><td data-label="D5 Description is filled in" data-sid="D5"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span></td><td data-label="D6 Defaults for one issue type stay off another" data-sid="D6"><span class="pill pill-fail"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-fail"/></svg><span class="word">Failed</span></span></td><td data-label="D7 A value typed on the create screen is kept" data-sid="D7"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span></td><td class="score" data-label="Passed">5 of 7</td></tr>
+      <tr><th scope="row"><a href="#app-app.loomwise.default-values">Default Field Values for Jira</a></th><td class="untested" colspan="8"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> <a href="#app-app.loomwise.default-values">See why</a></td></tr>
+      <tr><th scope="row"><a href="#app-com.gebsun.plugins.jira.defaultvalues">Default Values for &#x27;Create Issue&#x27; screen - Issue Templates</a></th><td class="untested" colspan="8"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> <a href="#app-com.gebsun.plugins.jira.defaultvalues">See why</a></td></tr>
+      <tr><th scope="row"><a href="#app-com.extratac.defaults-everywhere">Defaults Everywhere for Jira</a></th><td class="untested" colspan="8"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> <a href="#app-com.extratac.defaults-everywhere">See why</a></td></tr>
+      <tr><th scope="row"><a href="#app-com.intenso.jira.plugin.dynamic-forms">Dynamic Forms for Jira</a></th><td class="untested" colspan="8"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> <a href="#app-com.intenso.jira.plugin.dynamic-forms">See why</a></td></tr>
+      <tr><th scope="row"><a href="#app-com.ordixio.field-defaults">Field Defaults for Jira</a></th><td class="untested" colspan="8"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> <a href="#app-com.ordixio.field-defaults">See why</a></td></tr>
+      <tr><th scope="row"><a href="#app-net.bitwelt.IssueTemplate">Issue Templates Pro - Description Templates for Jira</a></th><td class="untested" colspan="8"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> <a href="#app-net.bitwelt.IssueTemplate">See why</a></td></tr>
+      <tr><th scope="row"><a href="#app-dev.katabarwalabs.jira-issue-templates">Issue Templates, Defaults and Recurring for Jira</a></th><td class="untested" colspan="8"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> <a href="#app-dev.katabarwalabs.jira-issue-templates">See why</a></td></tr>
+      <tr><th scope="row"><a href="#app-bigeazy.subtask.templates">Templating.app🚀Project Templates &amp; Issue Templates for Jira</a></th><td class="untested" colspan="8"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> <a href="#app-bigeazy.subtask.templates">See why</a></td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <section class="section section-next" aria-labelledby="apps-title">
+    <div class="section-head">
+      <h2 id="apps-title">What each app did</h2>
+      <p class="note">Each app's result in every check, its price and its store facts.</p>
+    </div>
+    <section class="app" id="app-seibertmedia.descriptiontemplates" aria-labelledby="app-seibertmedia.descriptiontemplates-title">
+      <h3 id="app-seibertmedia.descriptiontemplates-title">Kantega Issue Templates for Jira</h3>
+      <p class="vendor">by Kantega SSO</p>
+      <p class="tested">Version 8.9.0, tested on 27 November 2026. The version now on the Marketplace, 9.0.0, was not tested. <strong>5 of 7 checks passed</strong>.</p>
+      <p class="reply"><strong>The maker checked the results and asked for no change</strong>: <q>Agrees with the results. Says it leaves out checks 2 and 6 on purpose: setting an assignee would mean storing personal data, with what the GDPR then requires, and keeping Task values off a type with no template would mean running its changes on every new issue, even one with no template.</q></p>
+      <h4>What it did in each check</h4>
+      <ul class="outcomes">
+        <li><div class="outcome-head"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span> <span class="outcome-title"><span class="sid">D1</span> Priority is filled in</span></div><p>&#x27;PB Task one&#x27; got the priority High.</p><details><summary>What we read</summary><ol class="evidence"><li>PB Task one: priority High</li></ol></details></li>
+        <li><div class="outcome-head"><span class="pill pill-fail"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-fail"/></svg><span class="word">Failed</span></span> <span class="outcome-title"><span class="sid">D2</span> Assignee is filled in</span></div><p>&#x27;PB Task one&#x27; did not get the lab&#x27;s account as assignee.</p><details><summary>What we read</summary><ol class="evidence"><li>PB Task one: no assignee</li></ol></details></li>
+        <li><div class="outcome-head"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span> <span class="outcome-title"><span class="sid">D3</span> Labels are filled in</span></div><p>&#x27;PB Task one&#x27; got the label proofbench.</p><details><summary>What we read</summary><ol class="evidence"><li>PB Task one: label proofbench</li></ol></details></li>
+        <li><div class="outcome-head"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span> <span class="outcome-title"><span class="sid">D4</span> Components are filled in</span></div><p>&#x27;PB Task one&#x27; got the component Lab.</p><details><summary>What we read</summary><ol class="evidence"><li>PB Task one: component Lab</li></ol></details></li>
+        <li><div class="outcome-head"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span> <span class="outcome-title"><span class="sid">D5</span> Description is filled in</span></div><p>&#x27;PB Task one&#x27; got a description starting with &#x27;Steps to reproduce:&#x27;.</p><details><summary>What we read</summary><ol class="evidence"><li>PB Task one: description starting with &#x27;Steps to reproduce:&#x27;</li></ol></details></li>
+        <li><div class="outcome-head"><span class="pill pill-fail"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-fail"/></svg><span class="word">Failed</span></span> <span class="outcome-title"><span class="sid">D6</span> Defaults for one issue type stay off another</span></div><p>The Bug got the priority High, the label proofbench, the component Lab and a description starting with &#x27;Steps to reproduce:&#x27;, set in the app for Tasks only.</p><details><summary>What we read</summary><ol class="evidence"><li>PB Bug one: priority High, no assignee, label proofbench, component Lab, description starting with &#x27;Steps to reproduce:&#x27;</li></ol></details></li>
+        <li><div class="outcome-head"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span> <span class="outcome-title"><span class="sid">D7</span> A value typed on the create screen is kept</span></div><p>The second Task kept the priority and description typed on the create screen.</p><details><summary>What we read</summary><ol class="evidence"><li>PB Task two: priority Low, description &#x27;Typed by hand&#x27;</li></ol></details></li>
+      </ul>
+      <h4>Price and store facts</h4>
+      <dl class="store">
+        <div><dt>Price per year</dt><dd><ul class="prices"><li><span>10 users</span> Free</li><li><span>100 users</span> US$180</li><li><span>1,000 users</span> US$1,800</li></ul></dd></div>
+        <div><dt>Latest version in the store</dt><dd>9.0.0 (30 November 2026)</dd></div>
+        <div><dt>Installs</dt><dd>121</dd></div>
+        <div><dt>Store rating</dt><dd>3.3 of 5 from 3 reviews</dd></div>
+        <div><dt>Stores personal data</dt><dd>no</dd></div>
+      </dl>
+      <p class="links"><a href="https://marketplace.atlassian.com/apps/1228920" rel="nofollow noopener"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-external"/></svg>Store page</a><a class="badge-open" href="../../makers/#badge" data-key="seibertmedia.descriptiontemplates" data-name="Kantega Issue Templates for Jira" data-svg="../../badge/default-values/seibertmedia.descriptiontemplates.svg" data-image="https://world-wide-nodes.github.io/App_Testing_Lab/badge/default-values/seibertmedia.descriptiontemplates.svg" data-page="https://world-wide-nodes.github.io/App_Testing_Lab/c/default-values/#app-seibertmedia.descriptiontemplates" data-alt="Tested by Proofbench: 5 of 7 checks, November 2026" data-salt="717a38ddcc66f22f6e6973ec30add05b" data-hash="753f392b2af672a20f91c7dcc958dc4d28c19f05820877a3a245f74695a29b8e"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-badge"/></svg>Badge</a></p>
+      <p class="note">Prices are the store's yearly list prices in US dollars when we read them. They may have changed.</p>
+    </section>
+    <section class="app" id="app-app.loomwise.default-values" aria-labelledby="app-app.loomwise.default-values-title">
+      <h3 id="app-app.loomwise.default-values-title">Default Field Values for Jira</h3>
+      <p class="vendor">by Loomwise</p>
+      <p class="not-tested"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> Its maker did not answer our request.</p>
+      <h4>Price and store facts</h4>
+      <dl class="store">
+        <div><dt>Price per year</dt><dd><ul class="prices"><li><span>10 users</span> Free</li><li><span>100 users</span> US$350</li><li><span>1,000 users</span> US$3,500</li></ul></dd></div>
+        <div><dt>Latest version in the store</dt><dd>3.0.0 (26 October 2026)</dd></div>
+        <div><dt>Installs</dt><dd>not reported</dd></div>
+        <div><dt>Store rating</dt><dd>No reviews yet</dd></div>
+        <div><dt>Stores personal data</dt><dd>no</dd></div>
+      </dl>
+      <p class="links"><a href="https://marketplace.atlassian.com/apps/2378918054" rel="nofollow noopener"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-external"/></svg>Store page</a></p>
+      <p class="note">Prices are the store's yearly list prices in US dollars when we read them. They may have changed.</p>
+    </section>
+    <section class="app" id="app-com.gebsun.plugins.jira.defaultvalues" aria-labelledby="app-com.gebsun.plugins.jira.defaultvalues-title">
+      <h3 id="app-com.gebsun.plugins.jira.defaultvalues-title">Default Values for &#x27;Create Issue&#x27; screen - Issue Templates</h3>
+      <p class="vendor">by Big Fig Tree</p>
+      <p class="not-tested"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> Its maker did not answer our request.</p>
+      <h4>Price and store facts</h4>
+      <dl class="store">
+        <div><dt>Price per year</dt><dd><ul class="prices"><li><span>10 users</span> Free</li><li><span>100 users</span> US$430</li><li><span>1,000 users</span> US$1,585</li></ul></dd></div>
+        <div><dt>Latest version in the store</dt><dd>7.20.0 (27 November 2026)</dd></div>
+        <div><dt>Installs</dt><dd>2,397</dd></div>
+        <div><dt>Store rating</dt><dd>4.1 of 5 from 26 reviews</dd></div>
+        <div><dt>Stores personal data</dt><dd>no</dd></div>
+      </dl>
+      <p class="links"><a href="https://marketplace.atlassian.com/apps/1211873" rel="nofollow noopener"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-external"/></svg>Store page</a></p>
+      <p class="note">Prices are the store's yearly list prices in US dollars when we read them. They may have changed.</p>
+    </section>
+    <section class="app" id="app-com.extratac.defaults-everywhere" aria-labelledby="app-com.extratac.defaults-everywhere-title">
+      <h3 id="app-com.extratac.defaults-everywhere-title">Defaults Everywhere for Jira</h3>
+      <p class="vendor">by ExtraTac Apps</p>
+      <p class="not-tested"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> Its maker did not answer our request.</p>
+      <h4>Price and store facts</h4>
+      <dl class="store">
+        <div><dt>Price per year</dt><dd><ul class="prices"><li><span>10 users</span> Free</li><li><span>100 users</span> US$500</li><li><span>1,000 users</span> US$1,850</li></ul></dd></div>
+        <div><dt>Latest version in the store</dt><dd>3.1.0 (29 October 2026)</dd></div>
+        <div><dt>Installs</dt><dd>not reported</dd></div>
+        <div><dt>Store rating</dt><dd>No reviews yet</dd></div>
+        <div><dt>Stores personal data</dt><dd>no</dd></div>
+      </dl>
+      <p class="links"><a href="https://marketplace.atlassian.com/apps/1002341141" rel="nofollow noopener"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-external"/></svg>Store page</a></p>
+      <p class="note">Prices are the store's yearly list prices in US dollars when we read them. They may have changed.</p>
+    </section>
+    <section class="app" id="app-com.intenso.jira.plugin.dynamic-forms" aria-labelledby="app-com.intenso.jira.plugin.dynamic-forms-title">
+      <h3 id="app-com.intenso.jira.plugin.dynamic-forms-title">Dynamic Forms for Jira</h3>
+      <p class="vendor">by Deviniti</p>
+      <p class="not-tested"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> Its maker did not agree to publication.</p>
+      <h4>Price and store facts</h4>
+      <dl class="store">
+        <div><dt>Price per year</dt><dd><ul class="prices"><li><span>10 users</span> Free</li><li><span>100 users</span> US$650</li><li><span>1,000 users</span> US$4,655</li></ul></dd></div>
+        <div><dt>Latest version in the store</dt><dd>18.2.0 (16 November 2026)</dd></div>
+        <div><dt>Installs</dt><dd>2,412</dd></div>
+        <div><dt>Store rating</dt><dd>4.5 of 5 from 59 reviews</dd></div>
+        <div><dt>Stores personal data</dt><dd>no</dd></div>
+      </dl>
+      <p class="links"><a href="https://marketplace.atlassian.com/apps/1210820" rel="nofollow noopener"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-external"/></svg>Store page</a></p>
+      <p class="note">Prices are the store's yearly list prices in US dollars when we read them. They may have changed.</p>
+    </section>
+    <section class="app" id="app-com.ordixio.field-defaults" aria-labelledby="app-com.ordixio.field-defaults-title">
+      <h3 id="app-com.ordixio.field-defaults-title">Field Defaults for Jira</h3>
+      <p class="vendor">by Ordixio</p>
+      <p class="not-tested"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> Its maker did not answer our request.</p>
+      <h4>Price and store facts</h4>
+      <dl class="store">
+        <div><dt>Price per year</dt><dd><ul class="prices"><li><span>10 users</span> Free</li><li><span>100 users</span> US$400</li><li><span>1,000 users</span> US$1,540</li></ul></dd></div>
+        <div><dt>Latest version in the store</dt><dd>2.6.0 (31 July 2026)</dd></div>
+        <div><dt>Installs</dt><dd>2</dd></div>
+        <div><dt>Store rating</dt><dd>No reviews yet</dd></div>
+        <div><dt>Stores personal data</dt><dd>no</dd></div>
+      </dl>
+      <p class="links"><a href="https://marketplace.atlassian.com/apps/226326602" rel="nofollow noopener"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-external"/></svg>Store page</a></p>
+      <p class="note">Prices are the store's yearly list prices in US dollars when we read them. They may have changed.</p>
+    </section>
+    <section class="app" id="app-net.bitwelt.IssueTemplate" aria-labelledby="app-net.bitwelt.IssueTemplate-title">
+      <h3 id="app-net.bitwelt.IssueTemplate-title">Issue Templates Pro - Description Templates for Jira</h3>
+      <p class="vendor">by Narva Software</p>
+      <p class="not-tested"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> Its maker did not answer our request.</p>
+      <h4>Price and store facts</h4>
+      <dl class="store">
+        <div><dt>Price per year</dt><dd><ul class="prices"><li><span>10 users</span> Free</li><li><span>100 users</span> US$450</li><li><span>1,000 users</span> US$2,850</li></ul></dd></div>
+        <div><dt>Latest version in the store</dt><dd>8.33.0 (27 November 2026)</dd></div>
+        <div><dt>Installs</dt><dd>1,898</dd></div>
+        <div><dt>Store rating</dt><dd>4.2 of 5 from 54 reviews</dd></div>
+        <div><dt>Stores personal data</dt><dd>no</dd></div>
+      </dl>
+      <p class="links"><a href="https://marketplace.atlassian.com/apps/1228993" rel="nofollow noopener"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-external"/></svg>Store page</a></p>
+      <p class="note">Prices are the store's yearly list prices in US dollars when we read them. They may have changed.</p>
+    </section>
+    <section class="app" id="app-dev.katabarwalabs.jira-issue-templates" aria-labelledby="app-dev.katabarwalabs.jira-issue-templates-title">
+      <h3 id="app-dev.katabarwalabs.jira-issue-templates-title">Issue Templates, Defaults and Recurring for Jira</h3>
+      <p class="vendor">by Katabarwa Labs</p>
+      <p class="not-tested"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> Its maker did not answer our request.</p>
+      <h4>Price and store facts</h4>
+      <dl class="store">
+        <div><dt>Price per year</dt><dd><ul class="prices"><li><span>10 users</span> Free</li><li><span>100 users</span> US$790</li><li><span>1,000 users</span> US$3,595</li></ul></dd></div>
+        <div><dt>Latest version in the store</dt><dd>2.3.0 (12 October 2026)</dd></div>
+        <div><dt>Installs</dt><dd>1</dd></div>
+        <div><dt>Store rating</dt><dd>No reviews yet</dd></div>
+        <div><dt>Stores personal data</dt><dd>no</dd></div>
+      </dl>
+      <p class="links"><a href="https://marketplace.atlassian.com/apps/1557180267" rel="nofollow noopener"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-external"/></svg>Store page</a></p>
+      <p class="note">Prices are the store's yearly list prices in US dollars when we read them. They may have changed.</p>
+    </section>
+    <section class="app" id="app-bigeazy.subtask.templates" aria-labelledby="app-bigeazy.subtask.templates-title">
+      <h3 id="app-bigeazy.subtask.templates-title">Templating.app🚀Project Templates &amp; Issue Templates for Jira</h3>
+      <p class="vendor">by Seibert</p>
+      <p class="not-tested"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> Its maker did not agree to publication.</p>
+      <h4>Price and store facts</h4>
+      <dl class="store">
+        <div><dt>Price per year</dt><dd><ul class="prices"><li><span>10 users</span> Free</li><li><span>100 users</span> US$500</li><li><span>1,000 users</span> US$3,875</li></ul></dd></div>
+        <div><dt>Latest version in the store</dt><dd>11.14.0 (17 November 2026)</dd></div>
+        <div><dt>Installs</dt><dd>1,034</dd></div>
+        <div><dt>Store rating</dt><dd>4.8 of 5 from 77 reviews</dd></div>
+        <div><dt>Stores personal data</dt><dd>no</dd></div>
+      </dl>
+      <p class="links"><a href="https://marketplace.atlassian.com/apps/1224664" rel="nofollow noopener"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-external"/></svg>Store page</a></p>
+      <p class="note">Prices are the store's yearly list prices in US dollars when we read them. They may have changed.</p>
+    </section>
+  </section>
+
+  <section class="section section-next" aria-labelledby="method-title">
+    <div class="section-head">
+      <h2 id="method-title">How to repeat these checks</h2>
+      <p>Every app got the same checks, in this order, on Free. Anyone with a site on that plan can repeat them. <a href="../../method/">How we run every comparison</a></p>
+    </div>
+    <ol class="checks" role="list">
+      <li><span class="sid-badge">D1</span><h3>Priority is filled in</h3><p>The app is set to give new Tasks the priority High. A Task is created with Jira&#x27;s Create button, typing only its summary, and its saved priority is read. If the value comes only after one of the app&#x27;s templates is chosen or its own form is used, the result is partial.</p></li>
+      <li><span class="sid-badge">D2</span><h3>Assignee is filled in</h3><p>The app is set to assign new Tasks to the lab&#x27;s account, in a project that leaves new issues unassigned. The same Task&#x27;s saved assignee is read. If the value comes only after one of the app&#x27;s templates is chosen or its own form is used, the result is partial.</p></li>
+      <li><span class="sid-badge">D3</span><h3>Labels are filled in</h3><p>The app is set to give new Tasks the label proofbench. The same Task&#x27;s saved labels are read. If the value comes only after one of the app&#x27;s templates is chosen or its own form is used, the result is partial.</p></li>
+      <li><span class="sid-badge">D4</span><h3>Components are filled in</h3><p>The app is set to give new Tasks the component Lab. The same Task&#x27;s saved components are read. If the value comes only after one of the app&#x27;s templates is chosen or its own form is used, the result is partial.</p></li>
+      <li><span class="sid-badge">D5</span><h3>Description is filled in</h3><p>The app is set to give new Tasks a description that starts with &#x27;Steps to reproduce:&#x27;. The same Task&#x27;s saved description is read. If the value comes only after one of the app&#x27;s templates is chosen or its own form is used, the result is partial.</p></li>
+      <li><span class="sid-badge">D6</span><h3>Defaults for one issue type stay off another</h3><p>A Bug is created the same way, with nothing set for Bugs in the app: Jira&#x27;s Create dialog is opened on Task, where the app fills in its values, and the work type is switched to Bug before the summary is typed. None of the values the app gave the Task may appear on the saved Bug. If the app filled in nothing on the Task, this check cannot be judged.</p></li>
+      <li><span class="sid-badge">D7</span><h3>A value typed on the create screen is kept</h3><p>A second Task is created with the priority Low and the description &#x27;Typed by hand&#x27; entered on the create screen. Each of these two fields that the app fills in must keep what was typed. If the app fills in neither, this check cannot be judged.</p></li>
+    </ol>
+  </section>
+
+  <section class="section section-next" aria-labelledby="corrections-title">
+    <h2 id="corrections-title">Corrections</h2>
+    <p>No corrections so far.</p>
+    <p class="note">Found a mistake? <a href="../../about/#report">Tell us</a>. We correct it within three working days and date the correction here.</p>
   </section>
 </div>
 </article>
+
+<dialog class="badge-dialog" id="badge-dialog" aria-labelledby="badge-dialog-title">
+  <div class="badge-dialog-head">
+    <h2 id="badge-dialog-title">Badge for <span data-fill="name"></span></h2>
+    <button class="badge-dialog-close" type="button" data-action="close" aria-label="Close"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-fail"/></svg></button>
+  </div>
+  <div data-step="ask">
+    <p>For the app's maker: type the code from our message to get your badge.</p>
+    <form class="badge-code" novalidate>
+      <label for="badge-code-input">Your code</label>
+      <div class="badge-code-row">
+        <input id="badge-code-input" name="code" type="text" autocomplete="one-time-code" autocapitalize="characters" spellcheck="false" placeholder="ABCD-EFGH" maxlength="20">
+        <button class="btn btn-primary" type="submit">Get my badge</button>
+      </div>
+      <p class="badge-error" data-fill="error" role="alert" hidden></p>
+    </form>
+  </div>
+  <div data-step="none" hidden>
+    <p>We have not sent a code for this app yet. If you make it, reply to our message or write to <a href="mailto:proofbench.lab@proton.me">proofbench.lab@proton.me</a>.</p>
+  </div>
+  <div data-step="got" hidden>
+    <div class="badge-preview"><img data-fill="preview" alt=""></div>
+    <div class="btn-row">
+      <a class="btn btn-primary" data-fill="svg-file" href="#"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-down"/></svg>Download SVG</a>
+      <button class="btn btn-secondary" type="button" data-action="png"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-down"/></svg>Download PNG</button>
+    </div>
+    <label for="badge-html">Code for your website</label>
+    <textarea id="badge-html" data-fill="html" rows="4" readonly></textarea>
+    <div class="badge-copy-row">
+      <button class="btn btn-secondary" type="button" data-action="copy"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-code"/></svg>Copy the code</button>
+      <span class="note" data-fill="copied" role="status"></span>
+    </div>
+    <p class="note">Link the badge to this page, so buyers can check it. Use the PNG where you can only upload an image, such as your Marketplace listing. The code for your website always shows the latest published result; a downloaded file does not change, so download it again after a re-test.</p>
+  </div>
+</dialog>
+<script src="../../assets/badge.js?v=d05e2a078a" defer></script>
 
 </main>
 <footer class="foot">

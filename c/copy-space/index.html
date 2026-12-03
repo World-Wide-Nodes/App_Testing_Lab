@@ -7,12 +7,11 @@
 <meta name="theme-color" content="#f0edfd" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#15143a" media="(prefers-color-scheme: dark)">
 <title>Apps that copy a whole Confluence space · Proofbench</title>
-<meta name="description" content="A comparison in progress. Its results appear here once it is published.">
-<meta name="robots" content="noindex">
+<meta name="description" content="What each app that claims to answer CONFCLOUD-3191 does and does not do, tested with the same 7 checks.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Proofbench">
 <meta property="og:title" content="Apps that copy a whole Confluence space">
-<meta property="og:description" content="A comparison in progress. Its results appear here once it is published.">
+<meta property="og:description" content="What each app that claims to answer CONFCLOUD-3191 does and does not do, tested with the same 7 checks.">
 <meta property="og:url" content="https://world-wide-nodes.github.io/App_Testing_Lab/c/copy-space/">
 <meta property="og:image" content="https://world-wide-nodes.github.io/App_Testing_Lab/assets/share-proofbench.png">
 <meta property="og:image:width" content="1200">
@@ -22,7 +21,9 @@
 <meta name="twitter:image" content="https://world-wide-nodes.github.io/App_Testing_Lab/assets/share-proofbench.png">
 <meta name="twitter:image:alt" content="Proofbench: which Confluence or Jira app really does what you asked for? The same checks for every app, and results are never for sale.">
 <meta name="twitter:title" content="Apps that copy a whole Confluence space">
-<meta name="twitter:description" content="A comparison in progress. Its results appear here once it is published.">
+<meta name="twitter:description" content="What each app that claims to answer CONFCLOUD-3191 does and does not do, tested with the same 7 checks.">
+<link rel="canonical" href="https://world-wide-nodes.github.io/App_Testing_Lab/c/copy-space/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Apps that copy a whole Confluence space","description":"What each app that claims to answer CONFCLOUD-3191 does and does not do, tested with the same 7 checks.","url":"https://world-wide-nodes.github.io/App_Testing_Lab/c/copy-space/","mainEntityOfPage":"https://world-wide-nodes.github.io/App_Testing_Lab/c/copy-space/","author":{"@type":"Organization","@id":"https://world-wide-nodes.github.io/App_Testing_Lab/#lab","name":"Proofbench","url":"https://world-wide-nodes.github.io/App_Testing_Lab/","email":"proofbench.lab@proton.me"},"publisher":{"@type":"Organization","@id":"https://world-wide-nodes.github.io/App_Testing_Lab/#lab","name":"Proofbench","url":"https://world-wide-nodes.github.io/App_Testing_Lab/","email":"proofbench.lab@proton.me"},"about":[{"@type":"SoftwareApplication","name":"ScriptRunner for Confluence","applicationCategory":"BusinessApplication","publisher":{"@type":"Organization","name":"The Adaptavist Group"},"url":"https://marketplace.atlassian.com/apps/1215215"},{"@type":"SoftwareApplication","name":"Copy Space for Confluence","applicationCategory":"BusinessApplication","publisher":{"@type":"Organization","name":"Appfire"},"url":"https://marketplace.atlassian.com/apps/1212099"},{"@type":"SoftwareApplication","name":"Space Copier for Confluence","applicationCategory":"BusinessApplication","url":"https://marketplace.atlassian.com/apps/1678477944"},{"@type":"SoftwareApplication","name":"Space Copy and Templates for Confluence","applicationCategory":"BusinessApplication","publisher":{"@type":"Organization","name":"Katabarwa Labs"},"url":"https://marketplace.atlassian.com/apps/2815938995"}],"datePublished":"2026-12-03T08:41:32Z","dateModified":"2026-12-03T08:41:32Z","image":"https://world-wide-nodes.github.io/App_Testing_Lab/assets/share-proofbench.png"}</script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/site.css?v=07ff1fd117">
 </head>
@@ -74,30 +75,184 @@
 <header class="page-head">
   <div class="wrap">
     <p class="crumbs"><a href="../../#comparisons"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg>All comparisons</a></p>
-    <p class="kicker">Comparison in progress</p>
+    <p class="kicker">Comparison of Confluence Cloud apps</p>
     <h1>Apps that copy a whole Confluence space</h1>
-    <p class="lead">We are testing every Confluence Cloud app that claims to answer the request <a href="https://jira.atlassian.com/browse/CONFCLOUD-3191" rel="nofollow noopener">CONFCLOUD-3191</a>, 883 votes, 411 watchers, with the same checks for each. The results appear on this page once the comparison is published.</p>
+    <p class="lead">They all claim to answer the request <a href="https://jira.atlassian.com/browse/CONFCLOUD-3191">CONFCLOUD-3191</a>: <q>Easily create a copy of an entire space</q>. We installed each one on our own test site and ran the same 7 checks on it.</p>
+    <div class="answer answer-none">
+      <span class="icon-tile"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-info"/></svg></span>
+      <div>
+        <p class="answer-kicker">The short answer</p>
+        <p class="answer-line">No app passed all 7 checks.</p>
+        <p>1 of 4 apps were tested. Each result is below, A to Z by name. <a href="#results">See every check</a></p>
+      </div>
+    </div>
+    <ul class="facts">
+      <li><span>Request</span><span>CONFCLOUD-3191, 883 votes, 411 watchers, open since 2005, status <em>Gathering Interest</em> (read on 27 November 2026)</span></li>
+      <li><span>Apps</span><span>4 found, 1 tested</span></li>
+      <li><span>Tested on</span><span>the Premium plan</span></li>
+      <li><span>Dates</span><span>Published 3 December 2026</span></li>
+    </ul>
   </div>
 </header>
 
 <div class="wrap">
-  <section class="section section-first" aria-labelledby="stage-title">
+  <section class="section section-first" id="results" aria-labelledby="results-title">
     <div class="section-head">
-      <h2 id="stage-title">Where it stands</h2>
-      <p class="note">Each maker sees their own results first and has three working days to correct a fact or to object. <a href="../../method/">How we test</a></p>
+      <h2 id="results-title">Results</h2>
+      <p class="note">Apps are listed A to Z by name, not by result. Apps we could not test come last. A count leaves out checks that could not run.</p>
     </div>
-    <ul class="cards">
-      <li class="card card-progress">
-        <h3>Apps that copy a whole Confluence space</h3>
-        <p class="request">For the request <a href="https://jira.atlassian.com/browse/CONFCLOUD-3191" rel="nofollow noopener">CONFCLOUD-3191</a>, 883 votes, 411 watchers. 4 apps claim to answer it.</p>
-        <ol class="stages" role="list" aria-label="Stage"><li class="stage stage-done">Makers told</li><li class="stage stage-done">Testing</li><li class="stage stage-done">Makers check results</li><li class="stage stage-now" aria-current="step">Ready to publish</li><li class="stage stage-next">Published</li></ol>
-        <p class="progress-now"><strong>Now:</strong> The results are final and waiting to be published.</p>
-        <p class="note">App names and results appear here once the comparison is published.</p>
-      </li>
-    </ul>
+    <ol class="check-key"><li><span class="sid">C1</span> Every page is copied, in the same tree</li><li><span class="sid">C2</span> Page content is copied</li><li><span class="sid">C3</span> Attachments are copied</li><li><span class="sid">C4</span> Labels are copied</li><li><span class="sid">C5</span> Comments are copied</li><li><span class="sid">C6</span> Blog posts are copied</li><li><span class="sid">C7</span> Links point to the copy</li></ol>
+    <div class="matrix">
+    <table class="results">
+      <caption class="sr-only">Each app's result in each check</caption>
+      <thead><tr><th scope="col">App</th><th scope="col"><span class="sid">C1</span> <span class="stitle">Every page is copied, in the same tree</span></th><th scope="col"><span class="sid">C2</span> <span class="stitle">Page content is copied</span></th><th scope="col"><span class="sid">C3</span> <span class="stitle">Attachments are copied</span></th><th scope="col"><span class="sid">C4</span> <span class="stitle">Labels are copied</span></th><th scope="col"><span class="sid">C5</span> <span class="stitle">Comments are copied</span></th><th scope="col"><span class="sid">C6</span> <span class="stitle">Blog posts are copied</span></th><th scope="col"><span class="sid">C7</span> <span class="stitle">Links point to the copy</span></th><th scope="col" class="score">Passed</th></tr></thead>
+      <tbody>
+      <tr><th scope="row"><a href="#app-com.onresolve.confluence.groovy.groovyrunner">ScriptRunner for Confluence</a></th><td data-label="C1 Every page is copied, in the same tree" data-sid="C1"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span></td><td data-label="C2 Page content is copied" data-sid="C2"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span></td><td data-label="C3 Attachments are copied" data-sid="C3"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span></td><td data-label="C4 Labels are copied" data-sid="C4"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span></td><td data-label="C5 Comments are copied" data-sid="C5"><span class="pill pill-fail"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-fail"/></svg><span class="word">Failed</span></span></td><td data-label="C6 Blog posts are copied" data-sid="C6"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span></td><td data-label="C7 Links point to the copy" data-sid="C7"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span></td><td class="score" data-label="Passed">6 of 7</td></tr>
+      <tr><th scope="row"><a href="#app-ac-copy-space">Copy Space for Confluence</a></th><td class="untested" colspan="8"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> <a href="#app-ac-copy-space">See why</a></td></tr>
+      <tr><th scope="row"><a href="#app-com.mahjoubijalel.copy-space">Space Copier for Confluence</a></th><td class="untested" colspan="8"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> <a href="#app-com.mahjoubijalel.copy-space">See why</a></td></tr>
+      <tr><th scope="row"><a href="#app-dev.katabarwalabs.confluence-space-copy">Space Copy and Templates for Confluence</a></th><td class="untested" colspan="8"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> <a href="#app-dev.katabarwalabs.confluence-space-copy">See why</a></td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <section class="section section-next" aria-labelledby="apps-title">
+    <div class="section-head">
+      <h2 id="apps-title">What each app did</h2>
+      <p class="note">Each app's result in every check, its price and its store facts.</p>
+    </div>
+    <section class="app" id="app-com.onresolve.confluence.groovy.groovyrunner" aria-labelledby="app-com.onresolve.confluence.groovy.groovyrunner-title">
+      <h3 id="app-com.onresolve.confluence.groovy.groovyrunner-title">ScriptRunner for Confluence</h3>
+      <p class="vendor">by The Adaptavist Group</p>
+      <p class="tested">Version 14.5.0, tested on 27 November 2026. <strong>6 of 7 checks passed</strong>.</p>
+      <p class="reply"><strong>The maker did not reply within three working days</strong>.</p>
+      <h4>What it did in each check</h4>
+      <ul class="outcomes">
+        <li><div class="outcome-head"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span> <span class="outcome-title"><span class="sid">C1</span> Every page is copied, in the same tree</span></div><p>Every page is in the copy, under the same parent.</p><details><summary>What we read</summary><ol class="evidence"><li>Guide: under the home page</li><li>Setup: under &#x27;Guide&#x27;</li><li>FAQ: under &#x27;Guide&#x27;</li><li>Archive: under the home page</li><li>2025 notes: under &#x27;Archive&#x27;</li></ol></details></li>
+        <li><div class="outcome-head"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span> <span class="outcome-title"><span class="sid">C2</span> Page content is copied</span></div><p>Every copied page has the same content as the original, links aside.</p><details><summary>What we read</summary><ol class="evidence"><li>Guide: the same content</li><li>Setup: the same content</li><li>FAQ: the same content</li><li>Archive: the same content</li><li>2025 notes: the same content</li></ol></details></li>
+        <li><div class="outcome-head"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span> <span class="outcome-title"><span class="sid">C3</span> Attachments are copied</span></div><p>&#x27;Setup&#x27; in the copy has &#x27;checklist.txt&#x27; with the same size.</p><details><summary>What we read</summary><ol class="evidence"><li>Setup in the original: checklist.txt, 24 bytes</li><li>Setup in the copy: checklist.txt, 24 bytes</li></ol></details></li>
+        <li><div class="outcome-head"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span> <span class="outcome-title"><span class="sid">C4</span> Labels are copied</span></div><p>&#x27;Setup&#x27; in the copy has the label &#x27;howto&#x27;.</p><details><summary>What we read</summary><ol class="evidence"><li>Setup: label howto</li></ol></details></li>
+        <li><div class="outcome-head"><span class="pill pill-fail"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-fail"/></svg><span class="word">Failed</span></span> <span class="outcome-title"><span class="sid">C5</span> Comments are copied</span></div><p>&#x27;FAQ&#x27; in the copy lacks the comment.</p><details><summary>What we read</summary><ol class="evidence"><li>FAQ: no comments</li></ol></details></li>
+        <li><div class="outcome-head"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span> <span class="outcome-title"><span class="sid">C6</span> Blog posts are copied</span></div><p>The blog post &#x27;Space launched&#x27; is in the copy with the same content.</p><details><summary>What we read</summary><ol class="evidence"><li>Space launched: in the copy, the same content</li></ol></details></li>
+        <li><div class="outcome-head"><span class="pill pill-pass"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-pass"/></svg><span class="word">Passed</span></span> <span class="outcome-title"><span class="sid">C7</span> Links point to the copy</span></div><p>The link on &#x27;Guide&#x27; leads to the copy of &#x27;FAQ&#x27;.</p><details><summary>What we read</summary><ol class="evidence"><li>Guide: the link &#x27;the questions page&#x27; written as an address leads to the copy</li></ol></details></li>
+      </ul>
+      <h4>Price and store facts</h4>
+      <dl class="store">
+        <div><dt>Price per year</dt><dd><ul class="prices"><li><span>10 users</span> Free</li><li><span>100 users</span> US$2,670</li><li><span>1,000 users</span> US$9,270</li></ul></dd></div>
+        <div><dt>Latest version in the store</dt><dd>14.5.0 (24 November 2026)</dd></div>
+        <div><dt>Installs</dt><dd>4,755</dd></div>
+        <div><dt>Store rating</dt><dd>3.8 of 5 from 59 reviews</dd></div>
+        <div><dt>Stores personal data</dt><dd>no</dd></div>
+      </dl>
+      <p class="links"><a href="https://marketplace.atlassian.com/apps/1215215" rel="nofollow noopener"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-external"/></svg>Store page</a><a class="badge-open" href="../../makers/#badge" data-key="com.onresolve.confluence.groovy.groovyrunner" data-name="ScriptRunner for Confluence" data-svg="../../badge/copy-space/com.onresolve.confluence.groovy.groovyrunner.svg" data-image="https://world-wide-nodes.github.io/App_Testing_Lab/badge/copy-space/com.onresolve.confluence.groovy.groovyrunner.svg" data-page="https://world-wide-nodes.github.io/App_Testing_Lab/c/copy-space/#app-com.onresolve.confluence.groovy.groovyrunner" data-alt="Tested by Proofbench: 6 of 7 checks, November 2026" data-salt="8fca1cc0e54d0b9c6243642aaf7f7c52" data-hash="03c2e70f65561e5132b887d93955f8a5b7aa25e86746e8ff50c3d5ce2f0c728f"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-badge"/></svg>Badge</a></p>
+      <p class="note">Prices are the store's yearly list prices in US dollars when we read them. They may have changed.</p>
+    </section>
+    <section class="app" id="app-ac-copy-space" aria-labelledby="app-ac-copy-space-title">
+      <h3 id="app-ac-copy-space-title">Copy Space for Confluence</h3>
+      <p class="vendor">by Appfire</p>
+      <p class="not-tested"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> Its maker did not answer our request.</p>
+      <h4>Price and store facts</h4>
+      <dl class="store">
+        <div><dt>Price per year</dt><dd><ul class="prices"><li><span>10 users</span> Free</li><li><span>100 users</span> US$880</li><li><span>1,000 users</span> US$3,580</li></ul></dd></div>
+        <div><dt>Latest version in the store</dt><dd>4.1.0 (28 April 2026)</dd></div>
+        <div><dt>Installs</dt><dd>1,234</dd></div>
+        <div><dt>Store rating</dt><dd>3.8 of 5 from 32 reviews</dd></div>
+        <div><dt>Stores personal data</dt><dd>no</dd></div>
+      </dl>
+      <p class="links"><a href="https://marketplace.atlassian.com/apps/1212099" rel="nofollow noopener"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-external"/></svg>Store page</a></p>
+      <p class="note">Prices are the store's yearly list prices in US dollars when we read them. They may have changed.</p>
+    </section>
+    <section class="app" id="app-com.mahjoubijalel.copy-space" aria-labelledby="app-com.mahjoubijalel.copy-space-title">
+      <h3 id="app-com.mahjoubijalel.copy-space-title">Space Copier for Confluence</h3>
+      <p class="vendor">by An independent developer</p>
+      <p class="not-tested"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> Its maker did not answer our request.</p>
+      <h4>Price and store facts</h4>
+      <dl class="store">
+        <div><dt>Price per year</dt><dd><ul class="prices"><li><span>10 users</span> Free</li><li><span>100 users</span> US$500</li><li><span>1,000 users</span> US$3,350</li></ul></dd></div>
+        <div><dt>Latest version in the store</dt><dd>3.0.0 (12 November 2026)</dd></div>
+        <div><dt>Installs</dt><dd>not reported</dd></div>
+        <div><dt>Store rating</dt><dd>No reviews yet</dd></div>
+        <div><dt>Stores personal data</dt><dd>no</dd></div>
+      </dl>
+      <p class="links"><a href="https://marketplace.atlassian.com/apps/1678477944" rel="nofollow noopener"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-external"/></svg>Store page</a></p>
+      <p class="note">Prices are the store's yearly list prices in US dollars when we read them. They may have changed.</p>
+    </section>
+    <section class="app" id="app-dev.katabarwalabs.confluence-space-copy" aria-labelledby="app-dev.katabarwalabs.confluence-space-copy-title">
+      <h3 id="app-dev.katabarwalabs.confluence-space-copy-title">Space Copy and Templates for Confluence</h3>
+      <p class="vendor">by Katabarwa Labs</p>
+      <p class="not-tested"><span class="pill pill-na"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-na"/></svg><span class="word">Not tested</span></span> Its maker did not answer our request.</p>
+      <h4>Price and store facts</h4>
+      <dl class="store">
+        <div><dt>Price per year</dt><dd><ul class="prices"><li><span>10 users</span> Free</li><li><span>100 users</span> US$810</li><li><span>1,000 users</span> US$4,035</li></ul></dd></div>
+        <div><dt>Latest version in the store</dt><dd>2.2.0 (5 October 2026)</dd></div>
+        <div><dt>Installs</dt><dd>1</dd></div>
+        <div><dt>Store rating</dt><dd>No reviews yet</dd></div>
+        <div><dt>Stores personal data</dt><dd>no</dd></div>
+      </dl>
+      <p class="links"><a href="https://marketplace.atlassian.com/apps/2815938995" rel="nofollow noopener"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-external"/></svg>Store page</a></p>
+      <p class="note">Prices are the store's yearly list prices in US dollars when we read them. They may have changed.</p>
+    </section>
+  </section>
+
+  <section class="section section-next" aria-labelledby="method-title">
+    <div class="section-head">
+      <h2 id="method-title">How to repeat these checks</h2>
+      <p>Every app got the same checks, in this order, on the Premium plan. Anyone with a site on that plan can repeat them. <a href="../../method/">How we run every comparison</a></p>
+    </div>
+    <ol class="checks" role="list">
+      <li><span class="sid-badge">C1</span><h3>Every page is copied, in the same tree</h3><p>Each page of the original space must be in the copy, under the page with the same title as its parent in the original.</p></li>
+      <li><span class="sid-badge">C2</span><h3>Page content is copied</h3><p>Each copied page&#x27;s content must match the original&#x27;s, leaving links aside, which are judged on their own.</p></li>
+      <li><span class="sid-badge">C3</span><h3>Attachments are copied</h3><p>A file attached to the page &#x27;Setup&#x27; must be attached to its copy with the same name and size. If that page was not copied, this check cannot be judged.</p></li>
+      <li><span class="sid-badge">C4</span><h3>Labels are copied</h3><p>The label &#x27;howto&#x27; on the page &#x27;Setup&#x27; must be on its copy. If that page was not copied, this check cannot be judged.</p></li>
+      <li><span class="sid-badge">C5</span><h3>Comments are copied</h3><p>The comment on the page &#x27;FAQ&#x27; must be on its copy with the same text. If that page was not copied, this check cannot be judged.</p></li>
+      <li><span class="sid-badge">C6</span><h3>Blog posts are copied</h3><p>The blog post &#x27;Space launched&#x27; must be in the copy with the same content.</p></li>
+      <li><span class="sid-badge">C7</span><h3>Links point to the copy</h3><p>The link on the page &#x27;Guide&#x27; to the page &#x27;FAQ&#x27; must lead to the copy of that page, not back to the original. If either page was not copied, this check cannot be judged.</p></li>
+    </ol>
+  </section>
+
+  <section class="section section-next" aria-labelledby="corrections-title">
+    <h2 id="corrections-title">Corrections</h2>
+    <p>No corrections so far.</p>
+    <p class="note">Found a mistake? <a href="../../about/#report">Tell us</a>. We correct it within three working days and date the correction here.</p>
   </section>
 </div>
 </article>
+
+<dialog class="badge-dialog" id="badge-dialog" aria-labelledby="badge-dialog-title">
+  <div class="badge-dialog-head">
+    <h2 id="badge-dialog-title">Badge for <span data-fill="name"></span></h2>
+    <button class="badge-dialog-close" type="button" data-action="close" aria-label="Close"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-fail"/></svg></button>
+  </div>
+  <div data-step="ask">
+    <p>For the app's maker: type the code from our message to get your badge.</p>
+    <form class="badge-code" novalidate>
+      <label for="badge-code-input">Your code</label>
+      <div class="badge-code-row">
+        <input id="badge-code-input" name="code" type="text" autocomplete="one-time-code" autocapitalize="characters" spellcheck="false" placeholder="ABCD-EFGH" maxlength="20">
+        <button class="btn btn-primary" type="submit">Get my badge</button>
+      </div>
+      <p class="badge-error" data-fill="error" role="alert" hidden></p>
+    </form>
+  </div>
+  <div data-step="none" hidden>
+    <p>We have not sent a code for this app yet. If you make it, reply to our message or write to <a href="mailto:proofbench.lab@proton.me">proofbench.lab@proton.me</a>.</p>
+  </div>
+  <div data-step="got" hidden>
+    <div class="badge-preview"><img data-fill="preview" alt=""></div>
+    <div class="btn-row">
+      <a class="btn btn-primary" data-fill="svg-file" href="#"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-down"/></svg>Download SVG</a>
+      <button class="btn btn-secondary" type="button" data-action="png"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-down"/></svg>Download PNG</button>
+    </div>
+    <label for="badge-html">Code for your website</label>
+    <textarea id="badge-html" data-fill="html" rows="4" readonly></textarea>
+    <div class="badge-copy-row">
+      <button class="btn btn-secondary" type="button" data-action="copy"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-code"/></svg>Copy the code</button>
+      <span class="note" data-fill="copied" role="status"></span>
+    </div>
+    <p class="note">Link the badge to this page, so buyers can check it. Use the PNG where you can only upload an image, such as your Marketplace listing. The code for your website always shows the latest published result; a downloaded file does not change, so download it again after a re-test.</p>
+  </div>
+</dialog>
+<script src="../../assets/badge.js?v=d05e2a078a" defer></script>
 
 </main>
 <footer class="foot">
